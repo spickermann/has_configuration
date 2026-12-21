@@ -4,7 +4,7 @@ source "https://rubygems.org"
 
 gemspec
 
-gem "erb", "~> 6.0"
+gem "erb", "~> 6.1"
 gem "rake", "~> 13.4"
 gem "rspec", "~> 3.13"
 gem "rubocop-rspec", "~> 3.10"
